@@ -12,5 +12,5 @@ source: https://www.baeldung.com/spring-component-annotation
 @Controller
 
 <hr>
-**@Service**<br>
+<b>@Service</b><br>
 <i>@Service to indicate that they're holding the business logic</i>
