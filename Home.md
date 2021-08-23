@@ -11,4 +11,6 @@ source: https://www.baeldung.com/spring-component-annotation
 
 @Controller
 
-@Service
+<hr>
+**@Service**
+_@Service to indicate that they're holding the business logic_
