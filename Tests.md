@@ -12,3 +12,4 @@ org.junit vs org.junit.jupiter.api.Test
 
 @AutoConfigureTestDatabase
 
+@ActiveProfiles
