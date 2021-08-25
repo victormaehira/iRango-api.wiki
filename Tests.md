@@ -17,4 +17,6 @@ Para que o Spring não considere que os testes devem sempre ser executados utili
 
 @WebMvcTest
 
+@AutoConfigureMockMVc
+
 MockMvc
